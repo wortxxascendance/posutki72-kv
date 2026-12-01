@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://posutki72.ru/sitemap.xml
